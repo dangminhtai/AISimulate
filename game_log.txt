@@ -1,0 +1,8 @@
+Human: 2
+AI: 35
+Human: 40
+AI: 63
+Human: 70
+AI: 92
+Human: 99
+AI: 100
